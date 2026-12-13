@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Flores para juan peres</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+<style>
+:root{--bg1:#2a0f2c;--bg2:#0d0612;--ink:#f6dbe8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse at 50% 45%,var(--bg1),var(--bg2) 75%) fixed;color:var(--ink);font-family:'VT323','Courier New',monospace;font-size:1.25rem;min-height:100vh;display:flex;align-items:center;justify-content:center}
+main{width:100%;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;padding:12px}
+canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block}
+.side{padding:0 14px;font-size:1.3rem;line-height:1.35;font-style:normal;opacity:0;transition:opacity 3s 2s}
+.side p{margin:0 0 1em}
+body.on .side{opacity:1}
+.left,.right{text-align:left}
+#col{display:flex;flex-direction:column;align-items:center}
+#ps{opacity:0;transition:opacity 3s 4s;text-align:center;font-style:normal;font-size:1.4rem;margin:8px 0 0;max-width:520px}
+body.on #ps{opacity:1}
+.q{font-size:1.1rem;color:#ffbfd9}
+@media (max-width:900px){main{grid-template-columns:1fr;justify-items:center}.side{max-width:560px}.left{order:2}.right{order:3}}
+.side,#ps,#go span{text-shadow:0 0 4px #ffc2dc99,0 0 12px #f58ab866;animation:glow 3.5s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 6px #ffd9e8cc,0 0 20px #f58ab899}}
+#stage{position:relative}
+#go{position:absolute;inset:0;margin:auto;width:200px;height:170px;background:none;border:0;color:var(--ink);font:1.3rem 'VT323',monospace;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;transition:opacity 1s,transform 1s;animation:bob 2.4s ease-in-out infinite}
+#face{width:168px;height:112px;image-rendering:pixelated;filter:drop-shadow(0 0 18px #f58ab8aa);transition:transform .2s}
+#go:hover #face{transform:scale(1.08)}
+#go.off{opacity:0;transform:scale(1.5);pointer-events:none;animation:none}
+@keyframes bob{50%{transform:translateY(-8px)}}
+#bar{position:fixed;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;font:1.05rem 'VT323',monospace;opacity:.75}
+#bar label,#bar button{cursor:pointer;background:#ffffff14;border:1px solid #ffffff30;color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit}
+</style>
+</head>
+<body>
+<main>
+  <aside class="side left">
+<p>Nos conocimos un 8 de abril, cuando en Colmena decidieron armar lo que parecía la peor tortura: las productoras. Quién iba a imaginar que de algo tan engorroso, caótico y enredado como los grupos en Colmena iba a aparecer vos. A veces la vida esconde sus mejores regalos en los lugares más insospechados, y ahí estabas: un chico tan hermoso, amable, sensible, empático, honesto, y con la sonrisa más bella y luminosa que pude conocer este año.</p>
+<p>Si te soy sincera, ese día me daba un cagazo bárbaro. Me pesaba la idea de que tal vez te cayera mal, o de quedarme sin nadie con quien pasar el rato en esas clases. Pero bastó empezar a conocerte para que el cariño creciera a una velocidad que ni yo esperaba. De pronto, sin saber muy bien por qué ni cómo, me sentí en casa. Como si ya te hubiera conocido hace años. Es un sentimiento raro, difícil de explicar y único.. algo que, con toda honestidad, no me había pasado con nadie. Con vos sentí y sigo sintiendo algo verdaderamente especial, y ojalá, en algún rincón, a vos te pase un poquito lo mismo conmigo.</p>
+<p>Tu presencia en mi vida es de esas cosas contadas que cuido con amor y que me gustaría guardar para siempre, como si el tiempo pudiera detenerse cuando estás cerca. Amo tu amistad, amo el espacio que se arma cuando hablamos y amo cada pequeño detalle que construye a "Jael" (alias Juan Pérez JAJHDJADHAJH)</p>
+</aside>
+  <div id="col"><div id="stage"><canvas id="c" aria-label="Ramo de lirios blancos y rosados en pixel art"></canvas><button id="go" type="button" aria-label="Comenzar"><canvas id="face" width="24" height="16"></canvas><span>Toca para comenzar</span></button></div><p id="ps">posdata: te dedico la canción de fondo</p></div>
+  <aside class="side right">
+<p>A veces decir "gracias por existir" se queda corto, casi chiquito frente a todo lo que quisiera poner en palabras. Pero si tuviera que resumirlo todo en un abrazo hecho frase, solo te diría esto: gracias por ser vos. Gracias por todas esas luchas internas que nadie más ve, por esas batallas silenciosas que cargaste solo (aunque no sea lo que corresponde ni lo más justo) y que igual lograste atravesar. Hay una fuerza muy linda y muy valiosa en cómo seguís adelante, y de verdad quería darte las gracias por eso.</p>
+<p>Gracias también por abrirme la puerta a un pedacito de tu vida, por cada charla que se alarga sin darnos cuenta y por las risas que se multiplican, tanto cuando estamos solos como cuando se suman las amistades que compartimos (ahí tenés de testigo estrella a Morena Mayerhuana). Al final, es tan simple y tan grande como eso: gracias por ser quien sos, por tu belleza por dentro y por fuera, y ojalá sientas lo genuino de cada palabra que te digo.</p>
+<p>Te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo. Un "te amo" por cada uno de los años que vas a cumplir, aunque la verdad es que ningún "te amo" alcanza, ni se acerca, a medir lo mucho que te amo.</p>
+<p class="q">“I love you from the start” — Laufey.</p>
+</aside>
+</main>
+<div id="bar"><label>🎵 Cargar mi canción<input id="file" type="file" accept="audio/*" hidden></label><button id="mu" type="button" aria-label="Pausar o reanudar música">🔊</button></div>
+<audio id="au" src="cancion-pagina.m4a" loop preload="auto"></audio>
+<script>
+const W=200,H=140,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+cv.width=W;cv.height=H;ctx.imageSmoothingEnabled=false;
+function fit(){const a=innerWidth>900?innerWidth*.5:innerWidth-24;const s=Math.max(1,Math.min(Math.floor(a/W),Math.floor(innerHeight*.92/H),6));cv.style.width=W*s+'px';cv.style.height=H*s+'px'}
+fit();addEventListener('resize',fit);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function mk(s){const c=document.createElement('canvas');c.width=c.height=s;return c}
+const rp=['#6e1442','#a82a69','#d94d8f','#f27fb2','#ffbfd9'];
+function rose(R){const S=2*R+3,c=mk(S),g=c.getContext('2d');
+ for(let y=0;y<S;y++)for(let x=0;x<S;x++){
+  const dx=x+.5-S/2,dy=y+.5-S/2,d=Math.hypot(dx,dy),a=Math.atan2(dy,dx),e=R*(1+.07*Math.sin(5*a+1));
+  if(d>e)continue;let i;
+  if(d>e-1.1||d<R*.12)i=0;else{
+   const v=d/R*2.4-a/(2*Math.PI),b=v-Math.floor(v),l=(-dx-dy)/(R*1.6);
+   i=clamp(Math.floor(b*1.8+l*1.2+d/R*1.4),1,4);if(b<.09)i=Math.max(0,i-2)}
+  g.fillStyle=rp[i];g.fillRect(x,y,1,1)}
+ return c}
+function lily(R,pk){const S=2*R+9,c=mk(S),g=c.getContext('2d');
+ for(let y=0;y<S;y++)for(let x=0;x<S;x++){
+  const dx=x+.5-S/2,dy=y+.5-S/2,d=Math.hypot(dx,dy),a=Math.atan2(dy,dx),k=Math.abs(Math.cos(3*a)),
+   r=R*(.28+.72*Math.pow(k,1.4));
+  if(d>r)continue;let col;const l=(-dx-dy)/(R*1.5),t=d/r;
+  if(d>r-1)col=pk?'#b8467f':'#a79fc0';
+  else if(d<R*.22)col=d<R*.12?'#9fb34a':'#d8e07a';
+  else{col=pk?(l>.15?'#ffb3d3':l>-.2?'#f58ab8':'#e0609a'):(l>.15?'#ffffff':l>-.2?'#f2eff6':'#dcd6e8');
+   if(1-k<.07&&d>R*.3)col=pk?'#cf4f8c':'#d3cbe2';
+   if(t>.8&&k>.8)col=pk?(l>0?'#ffd9e8':'#ffc2dc'):(l>0?'#fdeaf2':'#f3d9e6')}
+  g.fillStyle=col;g.fillRect(x,y,1,1)}
+ for(let n=0;n<6;n++){const a=n*Math.PI/3+Math.PI/6,m=S/2;
+  for(let i=2;i<R*.62;i++){g.fillStyle='#e6d9a0';g.fillRect(Math.round(m+Math.cos(a)*i),Math.round(m+Math.sin(a)*i+i*.08),1,1)}
+  const ax=Math.round(m+Math.cos(a)*R*.62),ay=Math.round(m+Math.sin(a)*R*.62+2);
+  g.fillStyle='#b5531f';g.fillRect(ax-1,ay,3,2);g.fillStyle='#f2b14a';g.fillRect(ax-1,ay,2,1)}
+ return c}
+const F=[
+ ['lily',100,30,14,.0],['rose',74,50,11,.35],['rose',126,48,11,.5],['lily',50,72,12,.7],['lily',150,70,12,.85],
+ ['rose',100,62,10,1.0],['rose',68,92,10,1.2],['rose',132,93,10,1.35],
+ ['rose',40,48,9,1.5],['lily',160,46,9,1.6],['rose',22,86,9,1.7],['lily',178,84,9,1.8],['lily',100,92,9,1.9],
+ ['rose',68,24,9,2.0],['lily',132,22,9,2.1],['rose',164,98,8,2.2],['lily',38,100,8,2.3],['rose',116,76,8,2.4]
+].map((f,i)=>({type:f[0],tx:f[1],ty:f[2],R:f[3],d:f[4],ph:i*1.7,bx:100+(f[1]-100)*.07,
+ spr:lily(f[3],f[0]=='rose'),
+ leaves:i%2?[{t:.42,dir:-1,len:9}]:[{t:.5,dir:1,len:9}]}));
+const BY=118;
+function pt(f,t,h){const p1x=f.bx+(h.x-f.bx)*.1,p1y=BY-(BY-h.y)*.55,u=1-t;
+ return[u*u*f.bx+2*u*t*p1x+t*t*h.x,u*u*BY+2*u*t*p1y+t*t*h.y]}
+function px(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),w,h)}
+function leaf(x,y,dir,len){for(let i=0;i<len;i++){const w=Math.round(Math.sin(Math.PI*i/len)*3),yy=y-i*.45;
+  for(let j=-w;j<=w;j++)px(x+dir*i,yy+j,1,1,j<0?'#58b85a':'#2e7a3b')}}
+function bow(){px(94,117,12,16,'#2e7a3b');for(let i=0;i<16;i+=3)px(95+i%11,117,1,16,'#3f9a48');px(94,132,12,2,'#9bd37a');
+ px(94,112,12,5,'#d94d8f');px(94,112,12,1,'#f58ab8');px(94,116,12,1,'#a82a69');
+ for(let i=1;i<=13;i++){const h=Math.round(1+i*.45);
+  px(98-i,114-h,1,h*2,i%4==0?'#a82a69':'#e0609a');px(101+i,114-h,1,h*2,i%4==0?'#a82a69':'#e0609a')}
+ px(97,111,6,7,'#f27fb2');px(97,111,6,1,'#ffbfd9');px(97,117,6,1,'#a82a69');
+ for(let i=0;i<16;i++){px(97-i*.55,118+i,2,1,'#e0609a');px(101+i*.55,118+i,2,1,'#e0609a')}}
+const pet=Array.from({length:16},()=>({x:Math.random()*W,y:Math.random()*H,vx:4+Math.random()*6,vy:6+Math.random()*8,p:Math.random()*6,c:Math.random()<.5?'#ffbfd9':'#ffffff'}));
+const spk=Array.from({length:14},()=>({x:Math.random()*W,y:Math.random()*110,p:Math.random()*6,s:.8+Math.random()*1.4}));
+let last=0,T=0,started=false,syn=null,ac=null;
+function frame(ms){const dt=Math.min(.05,(ms-last)/1000||0);last=ms;if(started)T+=dt;ctx.clearRect(0,0,W,H);
+ const A=calm?0:1,hd=F.map(f=>{const g=clamp((T-f.d)/2.4,0,1),e=1-Math.pow(1-g,3),
+  sw=A*Math.sin(T*.9+f.ph)*2.2*e,sy=A*Math.cos(T*.9+f.ph)*.8*e;
+  return{g,e,x:f.bx+(f.tx-f.bx)*e+sw,y:BY+(f.ty-BY)*e+sy}});
+ spk.forEach(s=>{const v=Math.sin(T*s.s+s.p);if(v>.55){const c=v>.85?'#ffffff':'#ffbfd9';px(s.x,s.y,1,1,c);if(v>.85){px(s.x-1,s.y,3,1,c);px(s.x,s.y-1,1,3,c)}}});
+ F.forEach((f,i)=>{const h=hd[i];if(h.g<=0)return;
+  const N=70;for(let k=0;k<=N;k++){const t=k/N,[x,y]=pt(f,t,h);px(x,y,2,1,'#2e7a3b');px(x,y,1,1,'#58b85a')}
+  f.leaves.forEach(l=>{if(h.e>l.t+.1){const[x,y]=pt(f,l.t,h);leaf(x,y,l.dir,l.len)}})});
+ if(started)bow();
+ F.forEach((f,i)=>{const h=hd[i],b=clamp((h.g-.6)/.4,0,1);if(b<=0)return;
+  const s=Math.round(f.spr.width*b);if(s<1)return;ctx.drawImage(f.spr,Math.round(h.x-s/2),Math.round(h.y-s/2),s,s)});
+ started&&pet.forEach(p=>{p.x+=(p.vx+Math.sin(T+p.p)*6)*dt;p.y+=p.vy*dt;if(p.y>H||p.x>W){p.y=-4;p.x=Math.random()*W}
+  px(p.x,p.y,3,2,p.c);px(p.x+1,p.y+1,1,1,'#f27fb2')});
+ requestAnimationFrame(frame)}
+/* Botón de reproducir en pixel art */
+(()=>{const g=document.getElementById('face').getContext('2d');
+const R=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+R(1,0,22,16,'#4a1236');R(0,1,24,14,'#4a1236');
+R(1,2,22,12,'#d94d8f');R(2,1,20,14,'#d94d8f');
+R(2,2,20,1,'#f58ab8');R(1,3,1,9,'#f58ab8');R(2,13,20,1,'#a82a69');R(22,3,1,9,'#a82a69');
+const hs=[8,8,6,6,4,4,2,2];
+hs.forEach((h,i)=>R(10+i,9-h/2,1,h,'#a82a69'));
+hs.forEach((h,i)=>R(9+i,8-h/2,1,h,'#ffffff'));
+})();
+const au=document.getElementById('au');
+function synth(){ac=new(window.AudioContext||window.webkitAudioContext)();const m=ac.createGain();m.gain.value=.18;m.connect(ac.destination);
+ const ch=[[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7],[164.8,196,246.9]];let i=0;
+ function bar(){const t=ac.currentTime;ch[i%4].forEach((f,k)=>{const o=ac.createOscillator(),g=ac.createGain(),s=t+k*.35;o.type='triangle';o.frequency.value=f;o.connect(g);g.connect(m);
+  g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(.5,s+.1);g.gain.exponentialRampToValueAtTime(.001,s+3.6);o.start(s);o.stop(s+3.7)});i++}
+ bar();syn=setInterval(bar,3200)}
+function stopSynth(){if(syn){clearInterval(syn);syn=null}if(ac){ac.close();ac=null}}
+document.getElementById('go').onclick=function(){started=true;T=0;this.classList.add('off');document.body.classList.add('on');au.play().catch(()=>{if(!ac&&!syn)synth()})};
+document.getElementById('file').onchange=e=>{const f=e.target.files[0];if(!f)return;au.src=URL.createObjectURL(f);stopSynth();if(started)au.play().catch(()=>{})};
+document.getElementById('mu').onclick=()=>{if(ac){ac.state=='running'?ac.suspend():ac.resume()}else{au.paused?au.play():au.pause()}};
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
